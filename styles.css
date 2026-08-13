@@ -85,11 +85,47 @@ a:hover { color: #FF7A45; }
 
 .case-hidden { display: none !important; }
 
+/* ── Mobile nav ──
+   The desktop nav-links row (gap:34px, 4 links) has no room on phone widths
+   — it was overflowing the viewport below ~680px. Below that breakpoint it
+   collapses into a full-width dropdown behind a hamburger button instead. */
+.nav-toggle { display: none; }
+.nav-resume-mobile { display: none; }
+
+@media (max-width: 680px) {
+  nav { padding: 14px 20px !important; }
+  .nav-toggle {
+    display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 5px;
+    width: 44px; height: 44px; margin: -10px; padding: 0; border: 0; border-radius: 8px;
+    background: transparent; cursor: pointer; -webkit-tap-highlight-color: transparent;
+  }
+  .nav-toggle span { width: 20px; height: 1.5px; background: #F5F2EB; transition: transform .25s cubic-bezier(.16,1,.3,1), opacity .25s; }
+  .nav-toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(6.5px) rotate(45deg); }
+  .nav-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+  .nav-toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg); }
+
+  .nav-resume-desktop { display: none; }
+  .nav-resume-mobile { display: inline-flex; margin-top: 10px; align-self: flex-start; }
+
+  #nav-links {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 49;
+    flex-direction: column; align-items: stretch; gap: 0 !important;
+    padding: 78px 24px 28px;
+    background: #05070B;
+    border-bottom: 1px solid rgba(245,242,235,.12);
+    transform: translateY(-100%); opacity: 0; visibility: hidden;
+    transition: transform .35s cubic-bezier(.16,1,.3,1), opacity .3s, visibility 0s .35s;
+  }
+  #nav-links.nav-open { transform: translateY(0); opacity: 1; visibility: visible; transition: transform .35s cubic-bezier(.16,1,.3,1), opacity .3s, visibility 0s; }
+  #nav-links a.nav-link { padding: 16px 0; font-size: 13px !important; border-top: 1px solid rgba(245,242,235,.1); }
+  #nav-links a.nav-link:first-child { border-top: 0; }
+}
+
 /* ── Responsive ── */
 @media (max-width: 1024px) {
   [data-r="hero"] { grid-template-columns: 1fr !important; min-height: auto !important; }
   [data-r="hero-copy"] { order: 2; padding: 48px 24px 96px !important; }
-  [data-r="hero-media"] { order: 1; height: 54vh !important; min-height: 320px !important; }
+  [data-r="hero-media"] { order: 1; height: 54vh !important; height: 54dvh !important; min-height: 320px !important; }
   [data-r="hero-strip"] { order: 3 !important; position: static !important; flex-wrap: wrap; justify-content: flex-start !important; gap: 12px 22px !important; padding: 16px 24px 28px !important; }
   [data-r="split2"], [data-r="connect"], [data-r="avail"], [data-r="case"] { grid-template-columns: 1fr !important; }
   [data-r="metrics"] { grid-template-columns: repeat(2, 1fr) !important; }
@@ -114,4 +150,11 @@ a:hover { color: #FF7A45; }
   [data-r="case"] { padding: 40px 20px !important; margin: 0 -20px !important; }
   [data-r="contact-row"] { grid-template-columns: 1fr auto !important; gap: 10px !important; }
   [data-r="hero-copy"] { padding: 40px 20px 88px !important; }
+  /* "Selected work" filter pills: fits down to ~360px; on anything narrower
+     let the row wrap rather than clip or force horizontal scroll. */
+  #work > div:first-of-type { row-gap: 14px !important; }
+  #work > div:first-of-type > div:last-child { flex-wrap: wrap; }
+}
+@media (max-width: 400px) {
+  .tab-btn { padding: 10px 14px; font-size: 10.5px; }
 }

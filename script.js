@@ -138,6 +138,58 @@
     apply("all");
   }
 
+  // Mobile hamburger menu — below 680px #nav-links becomes a fixed dropdown
+  // (see styles.css). Closes on link click, outside click, Escape, or the
+  // viewport growing back past the breakpoint (e.g. rotating to landscape).
+  function initNavToggle() {
+    const btn = document.getElementById("nav-toggle");
+    const panel = document.getElementById("nav-links");
+    if (!btn || !panel) return;
+    const mq = window.matchMedia("(max-width: 680px)");
+    const setOpen = (open) => {
+      btn.setAttribute("aria-expanded", String(open));
+      panel.classList.toggle("nav-open", open);
+      document.body.style.overflow = open ? "hidden" : "";
+    };
+    btn.addEventListener("click", () => setOpen(btn.getAttribute("aria-expanded") !== "true"));
+    panel.addEventListener("click", (e) => { if (e.target.closest("a")) setOpen(false); });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape") setOpen(false); });
+    document.addEventListener("click", (e) => {
+      if (btn.getAttribute("aria-expanded") !== "true") return;
+      if (e.target === btn || btn.contains(e.target) || panel.contains(e.target)) return;
+      setOpen(false);
+    });
+    mq.addEventListener("change", (e) => { if (!e.matches) setOpen(false); });
+  }
+
+  // Safety net for the scroll-linked reveal animations ([data-reveal],
+  // [data-blur], .letter — all driven by CSS `animation-timeline: view()`).
+  // Support for that feature is inconsistent on mobile browsers, and even
+  // where it's nominally supported, an element already inside the viewport
+  // on load can get stuck at its pre-animation opacity: 0 until a scroll
+  // event happens to recompute it. Rather than feature-detecting (which
+  // can't distinguish "unsupported" from "supported but not computing
+  // reliably here"), this checks the actual rendered outcome: once an
+  // element scrolls into view, give the CSS animation a moment to finish,
+  // then force it visible if it's still sitting at opacity 0.
+  function initRevealFallback() {
+    const targets = document.querySelectorAll("[data-reveal], [data-blur], .letter");
+    if (!targets.length) return;
+    const reveal = (el) => { el.style.animation = "none"; el.style.opacity = "1"; el.style.transform = "none"; el.style.filter = "none"; };
+    if (!("IntersectionObserver" in window)) { targets.forEach(reveal); return; }
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        const el = entry.target;
+        observer.unobserve(el);
+        setTimeout(() => {
+          if (parseFloat(getComputedStyle(el).opacity) < 0.05) reveal(el);
+        }, 1200);
+      });
+    }, { threshold: 0.05, rootMargin: "0px 0px -5% 0px" });
+    targets.forEach((el) => observer.observe(el));
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
     initStars();
     initRailFill();
@@ -145,5 +197,7 @@
     initStackScroll();
     initTubes();
     initWorkFilter();
+    initNavToggle();
+    initRevealFallback();
   });
 })();
