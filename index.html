@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dharaneesh A M — Unity / XR Developer &amp; AI Engineer</title>
+<meta name="description" content="Unity / XR developer and AI / ML engineer. Real-time computer vision on live plant CCTV, VR industrial training suites, and shipped Unity + AI products.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<div style="max-width: 1600px; margin: 0 auto; position: relative;">
+
+  <nav style="position: fixed; top: 0; left: 0; right: 0; z-index: 50; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 18px 40px; background: linear-gradient(180deg, rgba(5,7,11,.92), rgba(5,7,11,0)); backdrop-filter: blur(6px);">
+    <a href="#top" style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: .16em; text-transform: uppercase; color: rgba(245,242,235,.9);">DAM</a>
+    <div style="display: flex; align-items: center; gap: 34px; font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; letter-spacing: .16em; text-transform: uppercase;">
+      <a href="#work" class="nav-link">Work</a>
+      <a href="#stack" class="nav-link">Stack</a>
+      <a href="#experience" class="nav-link">Experience</a>
+      <a href="#connect" class="nav-link">Connect</a>
+    </div>
+    <a href="assets/Dharaneesh_A_M_Resume.pdf" download class="btn-resume" style="font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; letter-spacing: .14em; text-transform: uppercase; border: 1px solid rgba(245,242,235,.28); border-radius: 999px; padding: 9px 18px;">Résumé ↓</a>
+  </nav>
+
+  <section id="top" data-r="hero" style="position: relative; min-height: 100vh; display: grid; grid-template-columns: 1.15fr .85fr; align-items: end; overflow: hidden;">
+    <canvas id="tubes-canvas" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; opacity: .85;"></canvas>
+    <div style="position: absolute; inset: 0; pointer-events: none; background: radial-gradient(120% 90% at 78% 30%, rgba(255,122,69,.16), transparent 60%), radial-gradient(90% 80% at 8% 78%, rgba(124,212,255,.10), transparent 62%), linear-gradient(90deg, rgba(5,7,11,.86) 0%, rgba(5,7,11,.42) 48%, rgba(5,7,11,.2) 100%);"></div>
+
+    <div data-r="hero-copy" style="position: relative; padding: 150px 0 56px 40px; animation: fade 1.2s ease both;">
+      <div style="display: flex; align-items: center; gap: 10px; font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; letter-spacing: .18em; text-transform: uppercase; color: rgba(245,242,235,.55); margin-bottom: 34px;">
+        <span style="width: 7px; height: 7px; border-radius: 50%; background: #FF7A45; animation: breathe 2.6s ease-in-out infinite;"></span>
+        <span>Chennai, India · Open to global roles</span>
+      </div>
+
+      <h1 style="margin: 0; font-size: clamp(44px, 6.6vw, 104px); line-height: .92; font-weight: 500; letter-spacing: -.035em;">
+<span style="display: inline-block; white-space: nowrap;"><span style="display: inline-block; animation: letterIn .9s cubic-bezier(.2,.8,.3,1) .05s both;">D</span><span style="display: inline-block; animation: letterIn .9s cubic-bezier(.2,.8,.3,1) .11s both;">h</span><span style="display: inline-block; animation: letterIn .9s cubic-bezier(.2,.8,.3,1) .17s both;">a</span><span style="display: inline-block; animation: letterIn .9s cubic-bezier(.2,.8,.3,1) .23s both;">r</span><span style="display: inline-block; animation: letterIn .9s cubic-bezier(.2,.8,.3,1) .29s both;">a</span><span style="display: inline-block; animation: letterIn .9s cubic-bezier(.2,.8,.3,1) .35s both;">n</span><span style="display: inline-block; animation: letterIn .9s cubic-bezier(.2,.8,.3,1) .41s both;">e</span><span style="display: inline-block; animation: letterIn .9s cubic-bezier(.2,.8,.3,1) .47s both;">e</span><span style="display: inline-block; animation: letterIn .9s cubic-bezier(.2,.8,.3,1) .53s both;">s</span><span style="display: inline-block; animation: letterIn .9s cubic-bezier(.2,.8,.3,1) .59s both;">h</span></span><br /><span style="display: inline-block; color: rgba(245,242,235,.42); animation: letterIn .9s cubic-bezier(.2,.8,.3,1) .68s both;">A</span><span style="display: inline-block; width: .3em;"> </span><span style="display: inline-block; color: rgba(245,242,235,.42); animation: letterIn .9s cubic-bezier(.2,.8,.3,1) .76s both;">M</span>
+      </h1>
+
+      <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 12px 18px; margin-top: 30px; font-size: clamp(20px, 2.3vw, 34px); line-height: 1.15; letter-spacing: -.02em; font-weight: 400;">
+        <span style="color: #FF7A45;">Unity / XR Developer</span>
+        <span style="color: rgba(245,242,235,.3); font-size: .8em;">✦</span>
+        <span style="color: #7CD4FF;">AI / ML Engineer</span>
+      </div>
+
+      <p style="max-width: 620px; margin: 32px 0 0; font-size: clamp(15px, 1.25vw, 18.5px); line-height: 1.62; color: rgba(245,242,235,.66);">
+        Two years building things that run in real places: a YOLO-based PPE detection system watching factory CCTV 24/7 at Delphi-TVS, a 27-module VR training suite for L&amp;T, and apps published on Google Play. I own the whole path — data, model, engine, deployment.
+      </p>
+
+      <div style="display: flex; flex-wrap: wrap; gap: 14px; margin-top: 40px;">
+        <a href="#work" class="btn-solid" style="display: inline-flex; align-items: center; gap: 10px; background: #F5F2EB; color: #05070B; border-radius: 999px; padding: 15px 26px; font-size: 14px; font-weight: 500; letter-spacing: .01em;">See the work <span style="font-family: 'IBM Plex Mono', monospace;">↓</span></a>
+        <a href="mailto:dharaneeshrage@gmail.com" class="btn-outline-email" style="display: inline-flex; align-items: center; gap: 10px; border: 1px solid rgba(245,242,235,.24); border-radius: 999px; padding: 15px 26px; font-size: 14px; color: rgba(245,242,235,.86);">dharaneeshrage@gmail.com</a>
+      </div>
+    </div>
+
+    <div data-r="hero-media" style="position: relative; height: 100vh; min-height: 620px;">
+      <img src="assets/portrait.jpg" alt="Dharaneesh A M" style="width: 100%; height: 100%; object-fit: cover; object-position: 46% 24%; filter: saturate(.82) contrast(1.05);">
+      <div style="position: absolute; inset: 0; background: linear-gradient(90deg, #05070B 0%, rgba(5,7,11,.55) 26%, rgba(5,7,11,0) 62%), linear-gradient(0deg, #05070B 0%, rgba(5,7,11,0) 34%);"></div>
+    </div>
+
+    <div data-r="hero-strip" style="position: absolute; bottom: 0; left: 0; right: 0; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 18px 40px; border-top: 1px solid rgba(245,242,235,.1); font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; letter-spacing: .1em; color: rgba(245,242,235,.5); background: rgba(5,7,11,.4);">
+      <a href="https://github.com/DharaneeshAM" target="_blank" rel="noopener">github.com/DharaneeshAM</a>
+      <a href="https://linkedin.com/in/dharaneesh-a-m" target="_blank" rel="noopener">linkedin.com/in/dharaneesh-a-m</a>
+      <a href="tel:+919514589002">+91 95145 89002</a>
+      <span>©2026</span>
+    </div>
+  </section>
+
+  <section data-reveal="1" style="padding: 120px 40px 0;">
+    <div style="display: flex; align-items: center; gap: 16px; font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; letter-spacing: .18em; text-transform: uppercase; color: rgba(245,242,235,.4);">
+      <span>01 — Two tracks, one engineer</span>
+      <span style="flex: 1; height: 1px; background: rgba(245,242,235,.12);"></span>
+    </div>
+
+    <div data-r="split2" style="display: grid; grid-template-columns: 1fr 1fr; gap: 1px; margin-top: 44px; background: rgba(245,242,235,.12); border: 1px solid rgba(245,242,235,.12);">
+      <div style="background: #05070B; padding: 44px 40px 48px; position: relative; overflow: hidden;">
+        <div style="position: absolute; top: -60px; right: -60px; width: 240px; height: 240px; border-radius: 50%; background: radial-gradient(circle, rgba(255,122,69,.16), transparent 70%);"></div>
+        <div style="position: relative; font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; letter-spacing: .18em; text-transform: uppercase; color: #FF7A45;">Unity · XR</div>
+        <h2 style="position: relative; margin: 20px 0 0; font-size: clamp(26px, 2.7vw, 40px); line-height: 1.1; letter-spacing: -.025em; font-weight: 500;">Simulations people train on</h2>
+        <p style="position: relative; margin: 20px 0 0; font-size: 16px; line-height: 1.62; color: rgba(245,242,235,.62);">Unity 2D/3D, C#, Meta Quest, AR and VR training builds for factories and clinics. Gameplay systems, 3D interaction design, animation, WebGL / Android / iOS delivery.</p>
+        <div style="position: relative; display: flex; flex-wrap: wrap; gap: 8px; margin-top: 28px;">
+          <span style="font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; letter-spacing: .06em; padding: 7px 13px; border: 1px solid rgba(255,122,69,.35); border-radius: 999px; color: rgba(245,242,235,.82);">27 VR modules for L&amp;T</span>
+          <span style="font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; letter-spacing: .06em; padding: 7px 13px; border: 1px solid rgba(255,122,69,.35); border-radius: 999px; color: rgba(245,242,235,.82);">2 apps on Google Play</span>
+          <span style="font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; letter-spacing: .06em; padding: 7px 13px; border: 1px solid rgba(255,122,69,.35); border-radius: 999px; color: rgba(245,242,235,.82);">4 shipped 2D games</span>
+        </div>
+      </div>
+      <div style="background: #05070B; padding: 44px 40px 48px; position: relative; overflow: hidden;">
+        <div style="position: absolute; top: -60px; right: -60px; width: 240px; height: 240px; border-radius: 50%; background: radial-gradient(circle, rgba(124,212,255,.14), transparent 70%);"></div>
+        <div style="position: relative; font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; letter-spacing: .18em; text-transform: uppercase; color: #7CD4FF;">AI · ML</div>
+        <h2 style="position: relative; margin: 20px 0 0; font-size: clamp(26px, 2.7vw, 40px); line-height: 1.1; letter-spacing: -.025em; font-weight: 500;">Models that stay in production</h2>
+        <p style="position: relative; margin: 20px 0 0; font-size: 16px; line-height: 1.62; color: rgba(245,242,235,.62);">Computer vision end to end — dataset prep, YOLO and classification training, OCR, edge detection — plus OpenAI-powered agents with TTS/STT. Trained, tuned, then actually deployed.</p>
+        <div style="position: relative; display: flex; flex-wrap: wrap; gap: 8px; margin-top: 28px;">
+          <span style="font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; letter-spacing: .06em; padding: 7px 13px; border: 1px solid rgba(124,212,255,.32); border-radius: 999px; color: rgba(245,242,235,.82);">24/7 live plant deployment</span>
+          <span style="font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; letter-spacing: .06em; padding: 7px 13px; border: 1px solid rgba(124,212,255,.32); border-radius: 999px; color: rgba(245,242,235,.82);">95% medical imaging</span>
+          <span style="font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; letter-spacing: .06em; padding: 7px 13px; border: 1px solid rgba(124,212,255,.32); border-radius: 999px; color: rgba(245,242,235,.82);">91% quality inspection</span>
+        </div>
+      </div>
+    </div>
+
+    <div data-r="metrics" style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: rgba(245,242,235,.12); border: 1px solid rgba(245,242,235,.12); border-top: 0;">
+      <div style="background: #0A0E15; padding: 34px 32px;">
+        <div style="font-size: clamp(34px, 3.6vw, 52px); line-height: 1; letter-spacing: -.04em; font-weight: 500;" data-count="2" data-suffix="+">2+</div>
+        <div style="margin-top: 12px; font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; letter-spacing: .12em; text-transform: uppercase; color: rgba(245,242,235,.5);">Years shipping</div>
+      </div>
+      <div style="background: #0A0E15; padding: 34px 32px;">
+        <div style="font-size: clamp(34px, 3.6vw, 52px); line-height: 1; letter-spacing: -.04em; font-weight: 500;" data-count="24" data-suffix="/7">24/7</div>
+        <div style="margin-top: 12px; font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; letter-spacing: .12em; text-transform: uppercase; color: rgba(245,242,235,.5);">CV system in a live plant</div>
+      </div>
+      <div style="background: #0A0E15; padding: 34px 32px;">
+        <div style="font-size: clamp(34px, 3.6vw, 52px); line-height: 1; letter-spacing: -.04em; font-weight: 500;" data-count="27" data-suffix="">27</div>
+        <div style="margin-top: 12px; font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; letter-spacing: .12em; text-transform: uppercase; color: rgba(245,242,235,.5);">VR training modules</div>
+      </div>
+      <div style="background: #0A0E15; padding: 34px 32px;">
+        <div style="font-size: clamp(34px, 3.6vw, 52px); line-height: 1; letter-spacing: -.04em; font-weight: 500;" data-count="95" data-suffix="%">95%</div>
+        <div style="margin-top: 12px; font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; letter-spacing: .12em; text-transform: uppercase; color: rgba(245,242,235,.5);">Peak model accuracy</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="work" style="padding: 130px 40px 0;">
+    <div data-reveal="1" style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 28px;">
+      <div>
+        <div style="font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; letter-spacing: .18em; text-transform: uppercase; color: rgba(245,242,235,.4);">02 — Selected work</div>
+        <h2 style="margin: 18px 0 0; font-size: clamp(38px, 5.4vw, 84px); line-height: .96; letter-spacing: -.04em; font-weight: 500;"><span style="display: inline-block; white-space: nowrap;"><span class="letter" style="animation-range: entry 4% cover 50%;">M</span><span class="letter" style="animation-range: entry 7% cover 53%;">y</span></span><span style="display: inline-block; width: .3em;"> </span><span style="display: inline-block; white-space: nowrap;"><span class="letter" style="color: rgba(245,242,235,.4); animation-range: entry 10% cover 56%;">W</span><span class="letter" style="color: rgba(245,242,235,.4); animation-range: entry 13% cover 59%;">o</span><span class="letter" style="color: rgba(245,242,235,.4); animation-range: entry 16% cover 62%;">r</span><span class="letter" style="color: rgba(245,242,235,.4); animation-range: entry 19% cover 65%;">k</span></span></h2>
+      </div>
+      <div style="display: flex; gap: 8px; padding: 6px; border: 1px solid rgba(245,242,235,.14); border-radius: 999px;">
+        <button type="button" class="tab-btn active" data-track="all">All</button>
+        <button type="button" class="tab-btn" data-track="xr">Unity / XR</button>
+        <button type="button" class="tab-btn" data-track="ai">AI / ML</button>
+      </div>
+    </div>
+
+    <article data-r="case" data-track="ai" style="position: sticky; top: 78px; z-index: 1; background: #05070B; display: grid; grid-template-columns: 1fr 1.05fr; gap: 56px; align-items: center; padding: 60px 40px; margin: 56px -40px 0; border-top: 1px solid rgba(245,242,235,.16); box-shadow: 0 -30px 60px rgba(5,7,11,.85);">
+      <div>
+        <div style="display: flex; align-items: baseline; gap: 18px;">
+          <span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: rgba(245,242,235,.4);">01</span>
+          <span style="font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; letter-spacing: .16em; text-transform: uppercase; color: #7CD4FF;">AI / Computer Vision</span>
+        </div>
+        <h3 data-blur="1" style="margin: 22px 0 0; font-size: clamp(28px, 3vw, 46px); line-height: 1.06; letter-spacing: -.03em; font-weight: 500;">Industrial PPE Safety Monitoring</h3>
+        <div style="margin-top: 12px; font-size: 15px; color: rgba(245,242,235,.5);">Delphi-TVS (PHINIA–TVS joint venture) · manufacturing plant</div>
+        <p style="margin: 24px 0 0; font-size: 16.5px; line-height: 1.62; color: rgba(245,242,235,.68);">A real-time YOLO detection system running continuously on live plant CCTV. It reads helmets, gloves, safety goggles, masks and footwear across the floor and flags violations automatically, at roughly 85% detection accuracy — trained, tuned and deployed round the clock.</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 26px;">
+          <span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: .06em; padding: 6px 12px; background: rgba(245,242,235,.06); border-radius: 4px; color: rgba(245,242,235,.72);">YOLO</span>
+          <span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: .06em; padding: 6px 12px; background: rgba(245,242,235,.06); border-radius: 4px; color: rgba(245,242,235,.72);">OpenCV</span>
+          <span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: .06em; padding: 6px 12px; background: rgba(245,242,235,.06); border-radius: 4px; color: rgba(245,242,235,.72);">Python</span>
+          <span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: .06em; padding: 6px 12px; background: rgba(245,242,235,.06); border-radius: 4px; color: rgba(245,242,235,.72);">Roboflow</span>
+          <span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: .06em; padding: 6px 12px; background: rgba(245,242,235,.06); border-radius: 4px; color: rgba(245,242,235,.72);">Live CCTV</span>
+        </div>
+        <a href="https://e16ai.com/ppe" target="_blank" rel="noopener" class="case-link-cyan" style="display: inline-flex; align-items: center; gap: 10px; margin-top: 30px; font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; padding-bottom: 6px; border-bottom: 1px solid rgba(245,242,235,.3);">e16ai.com/ppe ↗</a>
+      </div>
+      <div style="position: relative; aspect-ratio: 4 / 3; border: 1px solid rgba(245,242,235,.12);">
+        <img src="assets/work-ppe.webp" alt="YOLO PPE detection bounding boxes drawn over a live factory CCTV feed" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+      </div>
+    </article>
+
+    <article data-r="case" data-track="xr" style="position: sticky; top: 78px; z-index: 2; background: #05070B; display: grid; grid-template-columns: 1.05fr 1fr; gap: 56px; align-items: center; padding: 60px 40px; margin: 0 -40px; border-top: 1px solid rgba(245,242,235,.16); box-shadow: 0 -30px 60px rgba(5,7,11,.85);">
+      <div style="position: relative; aspect-ratio: 4 / 3; border: 1px solid rgba(245,242,235,.12);">
+        <img src="assets/work-lt-vr.webp" alt="Trainee wearing a Meta Quest headset operating a CNC machine during L&amp;T VR training" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+      </div>
+      <div>
+        <div style="display: flex; align-items: baseline; gap: 18px;">
+          <span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: rgba(245,242,235,.4);">02</span>
+          <span style="font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; letter-spacing: .16em; text-transform: uppercase; color: #FF7A45;">Unity / VR</span>
+        </div>
+        <h3 data-blur="1" style="margin: 22px 0 0; font-size: clamp(28px, 3vw, 46px); line-height: 1.06; letter-spacing: -.03em; font-weight: 500;">VR Industrial Training Suite</h3>
+        <div style="margin-top: 12px; font-size: 15px; color: rgba(245,242,235,.5);">L&amp;T (Larsen &amp; Toubro) · 6-month engagement</div>
+        <p style="margin: 24px 0 0; font-size: 16.5px; line-height: 1.62; color: rgba(245,242,235,.68);">Immersive, scenario-based training across 27 factory process and safety problem statements, built in Unity for Meta Quest. It replaces high-risk on-floor practice with repeatable simulation — trainees can fail safely, then run it again.</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 26px;">
+          <span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: .06em; padding: 6px 12px; background: rgba(245,242,235,.06); border-radius: 4px; color: rgba(245,242,235,.72);">Unity</span>
+          <span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: .06em; padding: 6px 12px; background: rgba(245,242,235,.06); border-radius: 4px; color: rgba(245,242,235,.72);">C#</span>
+          <span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: .06em; padding: 6px 12px; background: rgba(245,242,235,.06); border-radius: 4px; color: rgba(245,242,235,.72);">Meta Quest</span>
+          <span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: .06em; padding: 6px 12px; background: rgba(245,242,235,.06); border-radius: 4px; color: rgba(245,242,235,.72);">3D interaction design</span>
+          <span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: .06em; padding: 6px 12px; background: rgba(245,242,235,.06); border-radius: 4px; color: rgba(245,242,235,.72);">Blender</span>
+        </div>
+      </div>
+    </article>
+
+    <article data-r="case" style="position: sticky; top: 78px; z-index: 3; background: #05070B; display: grid; grid-template-columns: 1fr 1.05fr; gap: 56px; align-items: center; padding: 60px 40px; margin: 0 -40px; border-top: 1px solid rgba(245,242,235,.16); box-shadow: 0 -30px 60px rgba(5,7,11,.85);">
+      <div>
+        <div style="display: flex; align-items: baseline; gap: 18px; flex-wrap: wrap;">
+          <span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: rgba(245,242,235,.4);">03</span>
+          <span style="font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; letter-spacing: .16em; text-transform: uppercase; color: #FF7A45;">Unity / VR</span>
+          <span style="font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; color: rgba(245,242,235,.25);">+</span>
+          <span style="font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; letter-spacing: .16em; text-transform: uppercase; color: #7CD4FF;">AI voice</span>
+        </div>
+        <h3 data-blur="1" style="margin: 22px 0 0; font-size: clamp(28px, 3vw, 46px); line-height: 1.06; letter-spacing: -.03em; font-weight: 500;">Puberphonia — AI-VR Voice Therapy</h3>
+        <div style="margin-top: 12px; font-size: 15px; color: rgba(245,242,235,.5);">Published on Google Play · built for a Chennai clinician</div>
+        <p style="margin: 24px 0 0; font-size: 16.5px; line-height: 1.62; color: rgba(245,242,235,.68);">A voice-therapy platform pairing real-time AI voice analysis — pitch and gender classification — with VR mirror therapy. Clinicians upload sessions, patients train against them, and progress is tracked across visits. The project where both halves of my work met in one product.</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 26px;">
+          <span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: .06em; padding: 6px 12px; background: rgba(245,242,235,.06); border-radius: 4px; color: rgba(245,242,235,.72);">Unity</span>
+          <span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: .06em; padding: 6px 12px; background: rgba(245,242,235,.06); border-radius: 4px; color: rgba(245,242,235,.72);">Voice ML</span>
+          <span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: .06em; padding: 6px 12px; background: rgba(245,242,235,.06); border-radius: 4px; color: rgba(245,242,235,.72);">VR mirror therapy</span>
+          <span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: .06em; padding: 6px 12px; background: rgba(245,242,235,.06); border-radius: 4px; color: rgba(245,242,235,.72);">Android</span>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; gap: 24px; margin-top: 30px;">
+          <a href="https://e16ai.com/puberphonia" target="_blank" rel="noopener" class="case-link-orange" style="display: inline-flex; align-items: center; gap: 10px; font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; padding-bottom: 6px; border-bottom: 1px solid rgba(245,242,235,.3);">Case page ↗</a>
+          <a href="https://play.google.com/store/search?q=puberphonia" target="_blank" rel="noopener" class="case-link-orange" style="display: inline-flex; align-items: center; gap: 10px; font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; padding-bottom: 6px; border-bottom: 1px solid rgba(245,242,235,.3);">Google Play ↗</a>
+        </div>
+      </div>
+      <div style="position: relative; aspect-ratio: 4 / 3; border: 1px solid rgba(245,242,235,.12);">
+        <img src="assets/work-puberphonia.webp" alt="Puberphonia app screen showing voice-pitch analysis next to a VR headset used for mirror therapy" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+      </div>
+    </article>
+
+    <article data-r="case" data-track="xr" style="position: sticky; top: 78px; z-index: 4; background: #05070B; display: grid; grid-template-columns: 1.05fr 1fr; gap: 56px; align-items: center; padding: 60px 40px; margin: 0 -40px; border-top: 1px solid rgba(245,242,235,.16); box-shadow: 0 -30px 60px rgba(5,7,11,.85);">
+      <div style="position: relative; aspect-ratio: 4 / 3; border: 1px solid rgba(245,242,235,.12);">
+        <img src="assets/work-ar-drone.webp" alt="VR headset view of a drone flight simulation with a heads-up display for altitude, speed and battery" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+      </div>
+      <div>
+        <div style="display: flex; align-items: baseline; gap: 18px;">
+          <span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: rgba(245,242,235,.4);">04</span>
+          <span style="font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; letter-spacing: .16em; text-transform: uppercase; color: #FF7A45;">Unity / AR</span>
+        </div>
+        <h3 data-blur="1" style="margin: 22px 0 0; font-size: clamp(28px, 3vw, 46px); line-height: 1.06; letter-spacing: -.03em; font-weight: 500;">VR Drone Flight Simulation</h3>
+        <div style="margin-top: 12px; font-size: 15px; color: rgba(245,242,235,.5);">Meta Quest · training for real drone operation</div>
+        <p style="margin: 24px 0 0; font-size: 16.5px; line-height: 1.62; color: rgba(245,242,235,.68);">A VR simulation of a real drone, built in Unity for Meta Quest. Trainees learn the actual controls and flight behaviour of the physical aircraft in headset — take-off, manoeuvring and landing — before ever putting a real drone in the air.</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 26px;">
+          <span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: .06em; padding: 6px 12px; background: rgba(245,242,235,.06); border-radius: 4px; color: rgba(245,242,235,.72);">Unity</span>
+          <span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: .06em; padding: 6px 12px; background: rgba(245,242,235,.06); border-radius: 4px; color: rgba(245,242,235,.72);">VR</span>
+          <span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: .06em; padding: 6px 12px; background: rgba(245,242,235,.06); border-radius: 4px; color: rgba(245,242,235,.72);">Meta Quest</span>
+          <span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: .06em; padding: 6px 12px; background: rgba(245,242,235,.06); border-radius: 4px; color: rgba(245,242,235,.72);">Flight physics</span>
+          <span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: .06em; padding: 6px 12px; background: rgba(245,242,235,.06); border-radius: 4px; color: rgba(245,242,235,.72);">3D interaction</span>
+        </div>
+      </div>
+    </article>
+
+    <div data-reveal="1" style="position: relative; z-index: 6; background: #05070B; border-top: 1px solid rgba(245,242,235,.12); padding: 56px 40px 0; margin: 0 -40px; box-shadow: 0 -30px 60px rgba(5,7,11,.9);">
+      <div style="font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; letter-spacing: .18em; text-transform: uppercase; color: rgba(245,242,235,.4);">Also shipped</div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1px; margin-top: 28px; background: transparent; border-top: 1px solid rgba(245,242,235,.12);">
+        <div class="shipped-card" style="background: #05070B; padding: 30px 26px 34px; border-right: 1px solid rgba(245,242,235,.12); border-bottom: 1px solid rgba(245,242,235,.12);">
+          <div style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: #FF7A45;">Unity / AR</div>
+          <h4 style="margin: 16px 0 0; font-size: 20px; line-height: 1.2; letter-spacing: -.02em; font-weight: 500;">Published AR App</h4>
+          <p style="margin: 12px 0 0; font-size: 14.5px; line-height: 1.55; color: rgba(245,242,235,.58);">A full marker-based and mobile Augmented Reality application shipped to the Google Play Store, plus Unity content for the Naan Mudhalvan government skilling program.</p>
+        </div>
+        <div class="shipped-card" style="background: #05070B; padding: 30px 26px 34px; border-right: 1px solid rgba(245,242,235,.12); border-bottom: 1px solid rgba(245,242,235,.12);">
+          <div style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: #7CD4FF;">AI / CV</div>
+          <h4 style="margin: 16px 0 0; font-size: 20px; line-height: 1.2; letter-spacing: -.02em; font-weight: 500;">Cam-Ring Profile Detection</h4>
+          <p style="margin: 12px 0 0; font-size: 14.5px; line-height: 1.55; color: rgba(245,242,235,.58);">8-class classification at 91%, OCR part-number checks and Canny edge anomaly detection, catching profile mismatches before assembly.</p>
+          <a href="https://e16ai.com/cam-profile" target="_blank" rel="noopener" class="mini-link-cyan" style="display: inline-block; margin-top: 18px; font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; letter-spacing: .1em; color: rgba(245,242,235,.6);">e16ai.com/cam-profile ↗</a>
+        </div>
+        <div class="shipped-card" style="background: #05070B; padding: 30px 26px 34px; border-right: 1px solid rgba(245,242,235,.12); border-bottom: 1px solid rgba(245,242,235,.12);">
+          <div style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: #7CD4FF;">AI / Medical</div>
+          <h4 style="margin: 16px 0 0; font-size: 20px; line-height: 1.2; letter-spacing: -.02em; font-weight: 500;">Colon Cancer Detection</h4>
+          <p style="margin: 12px 0 0; font-size: 14.5px; line-height: 1.55; color: rgba(245,242,235,.58);">Deep-learning image classification on medical imaging data, 95% accuracy, built as diagnostic support for hospital screening workflows.</p>
+        </div>
+        <div class="shipped-card" style="background: #05070B; padding: 30px 26px 34px; border-right: 1px solid rgba(245,242,235,.12); border-bottom: 1px solid rgba(245,242,235,.12);">
+          <div style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: rgba(245,242,235,.55);">Unity + AI</div>
+          <h4 style="margin: 16px 0 0; font-size: 20px; line-height: 1.2; letter-spacing: -.02em; font-weight: 500;">3D Interactive AI Chatbot</h4>
+          <p style="margin: 12px 0 0; font-size: 14.5px; line-height: 1.55; color: rgba(245,242,235,.58);">Animated real-character agent with online and offline modes — OpenAI dialogue, TTS/STT and real-time lip sync.</p>
+        </div>
+        <div class="shipped-card" style="background: #05070B; padding: 30px 26px 34px; border-right: 1px solid rgba(245,242,235,.12); border-bottom: 1px solid rgba(245,242,235,.12);">
+          <div style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: #FF7A45;">Unity / Games</div>
+          <h4 style="margin: 16px 0 0; font-size: 20px; line-height: 1.2; letter-spacing: -.02em; font-weight: 500;">2D Educational Games ×4</h4>
+          <p style="margin: 12px 0 0; font-size: 14.5px; line-height: 1.55; color: rgba(245,242,235,.58);">Gameplay systems, animation and UI across Android, iOS and WebGL, with AI-driven adaptive difficulty and smart NPC behaviour.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="stack" style="position: relative; height: 900vh; padding: 130px 0 0;">
+    <div data-r="stack-pin" style="position: sticky; top: 0; height: 100vh; display: flex; flex-direction: column; justify-content: center; gap: 64px; overflow: hidden;">
+    <div style="text-align: center; padding: 0 40px;">
+      <div style="font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; letter-spacing: .18em; text-transform: uppercase; color: rgba(245,242,235,.4);">03 — Tools</div>
+      <h2 style="margin: 18px 0 0; font-size: clamp(38px, 5.4vw, 78px); line-height: 1; letter-spacing: -.04em; font-weight: 500;">
+        <span style="display: inline-block; white-space: nowrap;"><span class="letter" style="animation-range: entry 2% cover 46%;">T</span><span class="letter" style="animation-range: entry 4% cover 48%;">e</span><span class="letter" style="animation-range: entry 6% cover 50%;">c</span><span class="letter" style="animation-range: entry 8% cover 52%;">h</span></span><span style="display: inline-block; width: .3em;"> </span><span style="display: inline-block; white-space: nowrap;"><span class="letter" style="animation-range: entry 10% cover 54%;">S</span><span class="letter" style="animation-range: entry 12% cover 56%;">t</span><span class="letter" style="animation-range: entry 14% cover 58%;">a</span><span class="letter" style="animation-range: entry 16% cover 60%;">c</span><span class="letter" style="animation-range: entry 18% cover 62%;">k</span></span>
+      </h2>
+      <div style="margin-top: 20px; font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; letter-spacing: .16em; text-transform: uppercase; color: rgba(245,242,235,.35);">Scroll →</div>
+    </div>
+
+    <div id="stack-row" style="display: flex; flex-wrap: nowrap; align-items: center; gap: 22px; width: max-content; padding: 0 12vw; will-change: transform;">
+      <span style="flex: none; white-space: nowrap; font-size: clamp(19px, 1.8vw, 29px); font-weight: 300; letter-spacing: .005em; line-height: 1; color: rgba(245,242,235,.45);">I write</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(34px, 4.4vw, 68px); font-weight: 500; letter-spacing: -.03em; line-height: 1; color: #F5F2EB;">C#</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(19px, 1.8vw, 29px); font-weight: 300; letter-spacing: .005em; line-height: 1; color: rgba(245,242,235,.45);">and</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(34px, 4.4vw, 68px); font-weight: 500; letter-spacing: -.03em; line-height: 1; color: #F5F2EB;">Python</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(19px, 1.8vw, 29px); font-weight: 300; letter-spacing: .005em; line-height: 1; color: rgba(245,242,235,.45);">, a little</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(34px, 4.4vw, 68px); font-weight: 500; letter-spacing: -.03em; line-height: 1; color: #F5F2EB;">C</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(19px, 1.8vw, 29px); font-weight: 300; letter-spacing: .005em; line-height: 1; color: rgba(245,242,235,.45);">, then</span>
+      <svg viewBox="0 0 120 60" style="flex: none; width: clamp(72px, 7vw, 120px); height: auto; overflow: visible;"><path d="M2 46 C 30 4, 90 4, 118 46" fill="none" stroke="#FF7A45" stroke-width="3" stroke-linecap="round"/></svg>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(19px, 1.8vw, 29px); font-weight: 300; letter-spacing: .005em; line-height: 1; color: rgba(245,242,235,.45);">build it in</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(34px, 4.4vw, 68px); font-weight: 500; letter-spacing: -.03em; line-height: 1; color: #FF7A45;">Unity</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(19px, 1.8vw, 29px); font-weight: 300; letter-spacing: .005em; line-height: 1; color: rgba(245,242,235,.45);">—</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(34px, 4.4vw, 68px); font-weight: 500; letter-spacing: -.03em; line-height: 1; color: #FF7A45;">2D</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(19px, 1.8vw, 29px); font-weight: 300; letter-spacing: .005em; line-height: 1; color: rgba(245,242,235,.45);">and</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(34px, 4.4vw, 68px); font-weight: 500; letter-spacing: -.03em; line-height: 1; color: #FF7A45;">3D</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(19px, 1.8vw, 29px); font-weight: 300; letter-spacing: .005em; line-height: 1; color: rgba(245,242,235,.45);">—</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(19px, 1.8vw, 29px); font-weight: 300; letter-spacing: .005em; line-height: 1; color: rgba(245,242,235,.45);">wiring</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(34px, 4.4vw, 68px); font-weight: 500; letter-spacing: -.03em; line-height: 1; color: #FF7A45;">gameplay systems</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(19px, 1.8vw, 29px); font-weight: 300; letter-spacing: .005em; line-height: 1; color: rgba(245,242,235,.45);">,</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(34px, 4.4vw, 68px); font-weight: 500; letter-spacing: -.03em; line-height: 1; color: #FF7A45;">physics</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(19px, 1.8vw, 29px); font-weight: 300; letter-spacing: .005em; line-height: 1; color: rgba(245,242,235,.45);">,</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(34px, 4.4vw, 68px); font-weight: 500; letter-spacing: -.03em; line-height: 1; color: #FF7A45;">animation</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(19px, 1.8vw, 29px); font-weight: 300; letter-spacing: .005em; line-height: 1; color: rgba(245,242,235,.45);">,</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(34px, 4.4vw, 68px); font-weight: 500; letter-spacing: -.03em; line-height: 1; color: #FF7A45;">prefabs</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(19px, 1.8vw, 29px); font-weight: 300; letter-spacing: .005em; line-height: 1; color: rgba(245,242,235,.45);">and</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(34px, 4.4vw, 68px); font-weight: 500; letter-spacing: -.03em; line-height: 1; color: #FF7A45;">UI / UX</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(19px, 1.8vw, 29px); font-weight: 300; letter-spacing: .005em; line-height: 1; color: rgba(245,242,235,.45);">, until it</span>
+      <svg viewBox="0 0 40 40" style="flex: none; width: clamp(24px, 2.4vw, 38px); height: auto;"><path d="M20 3 L20 37 M6 11 L34 29 M34 11 L6 29" stroke="#FF7A45" stroke-width="3" stroke-linecap="round"/></svg>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(19px, 1.8vw, 29px); font-weight: 300; letter-spacing: .005em; line-height: 1; color: rgba(245,242,235,.45);">lifts off the screen into</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(34px, 4.4vw, 68px); font-weight: 500; letter-spacing: -.03em; line-height: 1; color: #FF7A45;">Virtual Reality</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(19px, 1.8vw, 29px); font-weight: 300; letter-spacing: .005em; line-height: 1; color: rgba(245,242,235,.45);">and</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(34px, 4.4vw, 68px); font-weight: 500; letter-spacing: -.03em; line-height: 1; color: #FF7A45;">Augmented Reality</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(19px, 1.8vw, 29px); font-weight: 300; letter-spacing: .005em; line-height: 1; color: rgba(245,242,235,.45);">on</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(34px, 4.4vw, 68px); font-weight: 500; letter-spacing: -.03em; line-height: 1; color: #FF7A45;">Meta Quest</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(19px, 1.8vw, 29px); font-weight: 300; letter-spacing: .005em; line-height: 1; color: rgba(245,242,235,.45);">, with</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(34px, 4.4vw, 68px); font-weight: 500; letter-spacing: -.03em; line-height: 1; color: #FF7A45;">marker-based AR</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(19px, 1.8vw, 29px); font-weight: 300; letter-spacing: .005em; line-height: 1; color: rgba(245,242,235,.45);">and</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(34px, 4.4vw, 68px); font-weight: 500; letter-spacing: -.03em; line-height: 1; color: #FF7A45;">3D interaction design</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(19px, 1.8vw, 29px); font-weight: 300; letter-spacing: .005em; line-height: 1; color: rgba(245,242,235,.45);">, modelled in</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(34px, 4.4vw, 68px); font-weight: 500; letter-spacing: -.03em; line-height: 1; color: #F5F2EB;">Blender</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(19px, 1.8vw, 29px); font-weight: 300; letter-spacing: .005em; line-height: 1; color: rgba(245,242,235,.45);">and cut in</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(34px, 4.4vw, 68px); font-weight: 500; letter-spacing: -.03em; line-height: 1; color: #F5F2EB;">Premiere Pro</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(19px, 1.8vw, 29px); font-weight: 300; letter-spacing: .005em; line-height: 1; color: rgba(245,242,235,.45);">,</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(34px, 4.4vw, 68px); font-weight: 500; letter-spacing: -.03em; line-height: 1; color: #F5F2EB;">Photoshop</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(19px, 1.8vw, 29px); font-weight: 300; letter-spacing: .005em; line-height: 1; color: rgba(245,242,235,.45);">and</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(34px, 4.4vw, 68px); font-weight: 500; letter-spacing: -.03em; line-height: 1; color: #F5F2EB;">After Effects</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(19px, 1.8vw, 29px); font-weight: 300; letter-spacing: .005em; line-height: 1; color: rgba(245,242,235,.45);">.</span>
+      <svg viewBox="0 0 160 40" style="flex: none; width: clamp(90px, 9vw, 160px); height: auto; overflow: visible;"><path d="M2 20 C 22 -2, 42 42, 62 20 S 102 -2, 122 20 S 158 34, 158 20" fill="none" stroke="#7CD4FF" stroke-width="3" stroke-linecap="round"/></svg>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(19px, 1.8vw, 29px); font-weight: 300; letter-spacing: .005em; line-height: 1; color: rgba(245,242,235,.45);">On the other track I teach machines to look —</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(34px, 4.4vw, 68px); font-weight: 500; letter-spacing: -.03em; line-height: 1; color: #7CD4FF;">Computer Vision</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(19px, 1.8vw, 29px); font-weight: 300; letter-spacing: .005em; line-height: 1; color: rgba(245,242,235,.45);">,</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(34px, 4.4vw, 68px); font-weight: 500; letter-spacing: -.03em; line-height: 1; color: #7CD4FF;">Object Detection</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(19px, 1.8vw, 29px); font-weight: 300; letter-spacing: .005em; line-height: 1; color: rgba(245,242,235,.45);">,</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(34px, 4.4vw, 68px); font-weight: 500; letter-spacing: -.03em; line-height: 1; color: #7CD4FF;">YOLO</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(19px, 1.8vw, 29px); font-weight: 300; letter-spacing: .005em; line-height: 1; color: rgba(245,242,235,.45);">,</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(34px, 4.4vw, 68px); font-weight: 500; letter-spacing: -.03em; line-height: 1; color: #7CD4FF;">Image Classification</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(19px, 1.8vw, 29px); font-weight: 300; letter-spacing: .005em; line-height: 1; color: rgba(245,242,235,.45);">,</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(34px, 4.4vw, 68px); font-weight: 500; letter-spacing: -.03em; line-height: 1; color: #7CD4FF;">OCR</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(19px, 1.8vw, 29px); font-weight: 300; letter-spacing: .005em; line-height: 1; color: rgba(245,242,235,.45);">and</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(34px, 4.4vw, 68px); font-weight: 500; letter-spacing: -.03em; line-height: 1; color: #7CD4FF;">Canny Edge Detection</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(19px, 1.8vw, 29px); font-weight: 300; letter-spacing: .005em; line-height: 1; color: rgba(245,242,235,.45);">—</span>
+      <svg viewBox="0 0 60 60" style="flex: none; width: clamp(34px, 3.4vw, 56px); height: auto;"><path d="M34 4 L14 32 L28 32 L24 56 L46 26 L32 26 Z" fill="none" stroke="#7CD4FF" stroke-width="3" stroke-linejoin="round"/></svg>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(19px, 1.8vw, 29px); font-weight: 300; letter-spacing: .005em; line-height: 1; color: rgba(245,242,235,.45);">labelled in</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(34px, 4.4vw, 68px); font-weight: 500; letter-spacing: -.03em; line-height: 1; color: #F5F2EB;">Roboflow</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(19px, 1.8vw, 29px); font-weight: 300; letter-spacing: .005em; line-height: 1; color: rgba(245,242,235,.45);">, trained in</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(34px, 4.4vw, 68px); font-weight: 500; letter-spacing: -.03em; line-height: 1; color: #F5F2EB;">Jupyter</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(19px, 1.8vw, 29px); font-weight: 300; letter-spacing: .005em; line-height: 1; color: rgba(245,242,235,.45);">,</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(34px, 4.4vw, 68px); font-weight: 500; letter-spacing: -.03em; line-height: 1; color: #F5F2EB;">Anaconda</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(19px, 1.8vw, 29px); font-weight: 300; letter-spacing: .005em; line-height: 1; color: rgba(245,242,235,.45);">and</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(34px, 4.4vw, 68px); font-weight: 500; letter-spacing: -.03em; line-height: 1; color: #F5F2EB;">Google Colab</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(19px, 1.8vw, 29px); font-weight: 300; letter-spacing: .005em; line-height: 1; color: rgba(245,242,235,.45);">, then</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(34px, 4.4vw, 68px); font-weight: 500; letter-spacing: -.03em; line-height: 1; color: #7CD4FF;">fine-tuned</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(19px, 1.8vw, 29px); font-weight: 300; letter-spacing: .005em; line-height: 1; color: rgba(245,242,235,.45);">until the</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(34px, 4.4vw, 68px); font-weight: 500; letter-spacing: -.03em; line-height: 1; color: #7CD4FF;">Deep Learning</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(19px, 1.8vw, 29px); font-weight: 300; letter-spacing: .005em; line-height: 1; color: rgba(245,242,235,.45);">holds up on a factory floor,</span>
+      <svg viewBox="0 0 60 60" style="flex: none; width: clamp(34px, 3.4vw, 56px); height: auto;"><circle cx="30" cy="30" r="24" fill="none" stroke="#7CD4FF" stroke-width="3"/><circle cx="30" cy="30" r="9" fill="none" stroke="#7CD4FF" stroke-width="3"/></svg>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(19px, 1.8vw, 29px); font-weight: 300; letter-spacing: .005em; line-height: 1; color: rgba(245,242,235,.45);">and I give it a voice with the</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(34px, 4.4vw, 68px); font-weight: 500; letter-spacing: -.03em; line-height: 1; color: #7CD4FF;">OpenAI API</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(19px, 1.8vw, 29px); font-weight: 300; letter-spacing: .005em; line-height: 1; color: rgba(245,242,235,.45);">,</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(34px, 4.4vw, 68px); font-weight: 500; letter-spacing: -.03em; line-height: 1; color: #7CD4FF;">LLM agents</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(19px, 1.8vw, 29px); font-weight: 300; letter-spacing: .005em; line-height: 1; color: rgba(245,242,235,.45);">,</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(34px, 4.4vw, 68px); font-weight: 500; letter-spacing: -.03em; line-height: 1; color: #7CD4FF;">TTS</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(19px, 1.8vw, 29px); font-weight: 300; letter-spacing: .005em; line-height: 1; color: rgba(245,242,235,.45);">and</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(34px, 4.4vw, 68px); font-weight: 500; letter-spacing: -.03em; line-height: 1; color: #7CD4FF;">STT</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(19px, 1.8vw, 29px); font-weight: 300; letter-spacing: .005em; line-height: 1; color: rgba(245,242,235,.45);">.</span>
+      <svg viewBox="0 0 20 20" style="flex: none; width: clamp(12px, 1.2vw, 18px); height: auto;"><circle cx="10" cy="10" r="7" fill="#F5F2EB"/></svg>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(19px, 1.8vw, 29px); font-weight: 300; letter-spacing: .005em; line-height: 1; color: rgba(245,242,235,.45);">All of it versioned in</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(34px, 4.4vw, 68px); font-weight: 500; letter-spacing: -.03em; line-height: 1; color: #F5F2EB;">Git</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(19px, 1.8vw, 29px); font-weight: 300; letter-spacing: .005em; line-height: 1; color: rgba(245,242,235,.45);">and</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(34px, 4.4vw, 68px); font-weight: 500; letter-spacing: -.03em; line-height: 1; color: #F5F2EB;">GitHub</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(19px, 1.8vw, 29px); font-weight: 300; letter-spacing: .005em; line-height: 1; color: rgba(245,242,235,.45);">, written in</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(34px, 4.4vw, 68px); font-weight: 500; letter-spacing: -.03em; line-height: 1; color: #F5F2EB;">VS Code</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(19px, 1.8vw, 29px); font-weight: 300; letter-spacing: .005em; line-height: 1; color: rgba(245,242,235,.45);">, and shipped to</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(34px, 4.4vw, 68px); font-weight: 500; letter-spacing: -.03em; line-height: 1; color: #F5F2EB;">Android</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(19px, 1.8vw, 29px); font-weight: 300; letter-spacing: .005em; line-height: 1; color: rgba(245,242,235,.45);">,</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(34px, 4.4vw, 68px); font-weight: 500; letter-spacing: -.03em; line-height: 1; color: #F5F2EB;">iOS</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(19px, 1.8vw, 29px); font-weight: 300; letter-spacing: .005em; line-height: 1; color: rgba(245,242,235,.45);">and</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(34px, 4.4vw, 68px); font-weight: 500; letter-spacing: -.03em; line-height: 1; color: #F5F2EB;">WebGL</span>
+      <span style="flex: none; white-space: nowrap; font-size: clamp(19px, 1.8vw, 29px); font-weight: 300; letter-spacing: .005em; line-height: 1; color: rgba(245,242,235,.45);">.</span>
+    </div>
+    </div>
+  </section>
+
+  <section id="experience" data-reveal="1" style="padding: 130px 40px 0;">
+    <div style="font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; letter-spacing: .18em; text-transform: uppercase; color: rgba(245,242,235,.4);">04 — Experience</div>
+    <h2 style="margin: 18px 0 0; font-size: clamp(38px, 5.4vw, 78px); line-height: 1; letter-spacing: -.04em; font-weight: 500;"><span style="display: inline-block; white-space: nowrap;"><span class="letter" style="animation-range: entry 4% cover 50%;">W</span><span class="letter" style="animation-range: entry 6% cover 52%;">h</span><span class="letter" style="animation-range: entry 8% cover 54%;">e</span><span class="letter" style="animation-range: entry 10% cover 56%;">r</span><span class="letter" style="animation-range: entry 12% cover 58%;">e</span></span><span style="display: inline-block; width: .3em;"> </span><span style="display: inline-block; white-space: nowrap;"><span class="letter" style="animation-range: entry 14% cover 60%;">I</span><span class="letter" style="animation-range: entry 16% cover 62%;">'</span><span class="letter" style="animation-range: entry 18% cover 64%;">v</span><span class="letter" style="animation-range: entry 20% cover 66%;">e</span></span><span style="display: inline-block; width: .3em;"> </span><span style="display: inline-block; white-space: nowrap;"><span class="letter" style="animation-range: entry 22% cover 68%;">b</span><span class="letter" style="animation-range: entry 24% cover 70%;">u</span><span class="letter" style="animation-range: entry 26% cover 72%;">i</span><span class="letter" style="animation-range: entry 28% cover 74%;">l</span><span class="letter" style="animation-range: entry 30% cover 76%;">t</span></span></h2>
+
+    <div id="exp-rail" style="position: relative; margin-top: 48px;">
+    <div style="position: absolute; left: 13px; top: 56px; bottom: 12px; width: 1px; background: rgba(245,242,235,.14);"></div>
+    <div data-rail-fill="1" style="position: absolute; left: 13px; top: 56px; bottom: 12px; width: 1px; background: linear-gradient(180deg, #FF7A45, #7CD4FF); transform: scaleY(0); transform-origin: top; transition: transform 1.6s cubic-bezier(.16,1,.3,1);"></div>
+
+    <div data-r="exp-row" style="display: grid; grid-template-columns: 28px 240px 1fr; gap: 32px; padding: 56px 0 48px; border-top: 1px solid rgba(245,242,235,.12);">
+      <div style="position: relative;">
+        <span style="position: absolute; left: 7px; top: 6px; width: 13px; height: 13px; border-radius: 50%; background: #FF7A45; box-shadow: 0 0 0 5px rgba(255,122,69,.16);"></span>
+      </div>
+      <div>
+        <div style="display: inline-flex; align-items: center; gap: 8px; font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: #FF7A45; border: 1px solid rgba(255,122,69,.4); border-radius: 999px; padding: 6px 12px;"><span style="width: 6px; height: 6px; border-radius: 50%; background: #FF7A45; animation: breathe 2.6s ease-in-out infinite;"></span>In progress</div>
+        <div style="margin-top: 16px; font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: .1em; color: rgba(245,242,235,.6);">2024 — Present</div>
+        <div data-blur="1" style="margin-top: 14px; font-size: 19px; font-weight: 500; line-height: 1.3;">E16 AI XR Technology Pvt. Ltd.</div>
+        <div style="margin-top: 6px; font-size: 14.5px; color: rgba(245,242,235,.5);">Spatial AI · Chennai, India</div>
+      </div>
+      <div>
+        <h3 data-blur="1" style="margin: 0; font-size: clamp(24px, 2.4vw, 34px); line-height: 1.14; letter-spacing: -.025em; font-weight: 500;">XR &amp; AI Engineer</h3><div style="display: grid; gap: 18px; margin-top: 26px;">
+          <div style="display: grid; grid-template-columns: 22px 1fr; gap: 14px; font-size: 16px; line-height: 1.6; color: rgba(245,242,235,.68);"><span style="color: #7CD4FF; font-family: 'IBM Plex Mono', monospace; font-size: 12px; padding-top: 5px;">01</span><span>Designed and deployed the real-time YOLO PPE detection system running 24/7 across the Delphi-TVS plant on live CCTV, flagging violations automatically.</span></div>
+          <div style="display: grid; grid-template-columns: 22px 1fr; gap: 14px; font-size: 16px; line-height: 1.6; color: rgba(245,242,235,.68);"><span style="color: #7CD4FF; font-family: 'IBM Plex Mono', monospace; font-size: 12px; padding-top: 5px;">02</span><span>Built the cam-ring visual inspection pipeline — 8-class classification at 91%, OCR part-number verification and Canny edge anomaly checks — cutting manual inspection and rework.</span></div>
+          <div style="display: grid; grid-template-columns: 22px 1fr; gap: 14px; font-size: 16px; line-height: 1.6; color: rgba(245,242,235,.68);"><span style="color: #FF7A45; font-family: 'IBM Plex Mono', monospace; font-size: 12px; padding-top: 5px;">03</span><span>Developed the L&amp;T VR training suite: 27 process and safety problem statements over a six-month engagement.</span></div>
+          <div style="display: grid; grid-template-columns: 22px 1fr; gap: 14px; font-size: 16px; line-height: 1.6; color: rgba(245,242,235,.68);"><span style="color: #FF7A45; font-family: 'IBM Plex Mono', monospace; font-size: 12px; padding-top: 5px;">04</span><span>Created the Unity CBT application documenting the full pumping-solenoid assembly procedure for Delphi-TVS staff, delivered on site over two months as a standalone Windows build.</span></div>
+          <div style="display: grid; grid-template-columns: 22px 1fr; gap: 14px; font-size: 16px; line-height: 1.6; color: rgba(245,242,235,.68);"><span style="color: rgba(245,242,235,.4); font-family: 'IBM Plex Mono', monospace; font-size: 12px; padding-top: 5px;">05</span><span>Shipped Puberphonia (AI-VR voice therapy, published), a colon-cancer detection model at 95% accuracy, a Meta Quest drone simulation, a published AR app, and Unity content for the Naan Mudhalvan program.</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div data-r="exp-row" style="display: grid; grid-template-columns: 28px 240px 1fr; gap: 32px; padding: 48px 0 0; border-top: 1px solid rgba(245,242,235,.12);">
+      <div style="position: relative;">
+        <span style="position: absolute; left: 8px; top: 6px; width: 11px; height: 11px; border-radius: 50%; background: #05070B; border: 1px solid rgba(245,242,235,.45);"></span>
+      </div>
+      <div>
+        <div style="display: inline-flex; align-items: center; gap: 8px; font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: rgba(245,242,235,.6); border: 1px solid rgba(245,242,235,.22); border-radius: 999px; padding: 6px 12px;">Shipped</div>
+        <div style="margin-top: 16px; font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: .1em; color: rgba(245,242,235,.5);">2023 — 2024</div>
+        <div data-blur="1" style="margin-top: 14px; font-size: 19px; font-weight: 500; line-height: 1.3;">FOCUZAR</div>
+        <div style="margin-top: 6px; font-size: 14.5px; color: rgba(245,242,235,.5);">Chennai, India</div>
+      </div>
+      <div>
+        <h3 data-blur="1" style="margin: 0; font-size: clamp(24px, 2.4vw, 34px); line-height: 1.14; letter-spacing: -.025em; font-weight: 500;">Unity Developer / AI Engineer</h3>
+        <div style="display: grid; gap: 18px; margin-top: 26px;">
+          <div style="display: grid; grid-template-columns: 22px 1fr; gap: 14px; font-size: 16px; line-height: 1.6; color: rgba(245,242,235,.68);"><span style="color: #FF7A45; font-family: 'IBM Plex Mono', monospace; font-size: 12px; padding-top: 5px;">01</span><span>Developed four interactive 2D educational games in Unity and C#, building gameplay systems, animation and UI for Android, iOS and WebGL.</span></div>
+          <div style="display: grid; grid-template-columns: 22px 1fr; gap: 14px; font-size: 16px; line-height: 1.6; color: rgba(245,242,235,.68);"><span style="color: #7CD4FF; font-family: 'IBM Plex Mono', monospace; font-size: 12px; padding-top: 5px;">02</span><span>Built a real-character 3D interactive chatbot with animation, online and offline, integrating the OpenAI API with TTS/STT and real-time lip sync.</span></div>
+          <div style="display: grid; grid-template-columns: 22px 1fr; gap: 14px; font-size: 16px; line-height: 1.6; color: rgba(245,242,235,.68);"><span style="color: rgba(245,242,235,.4); font-family: 'IBM Plex Mono', monospace; font-size: 12px; padding-top: 5px;">03</span><span>Integrated AI/ML for adaptive gameplay and smarter NPC behaviour to deepen player engagement and simulation realism.</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div id="exp-next" style="display: grid; grid-template-columns: 28px 1fr; gap: 32px; padding: 48px 0 0;">
+      <div style="position: relative;">
+        <span style="position: absolute; left: 10px; top: 6px; width: 7px; height: 7px; border-radius: 50%; background: rgba(245,242,235,.3);"></span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 16px; flex-wrap: wrap;">
+        <div style="display: inline-flex; align-items: center; gap: 8px; font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: rgba(245,242,235,.45); border: 1px dashed rgba(245,242,235,.2); border-radius: 999px; padding: 6px 12px;">Next</div>
+        <span style="font-size: 16px; color: rgba(245,242,235,.5);">Unity / XR and AI engineering, internationally.</span>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <section style="padding: 130px 0 0; overflow: hidden;">
+    <div data-reveal="1" style="padding: 0 40px; display: flex; align-items: flex-end; justify-content: space-between; gap: 28px; flex-wrap: wrap;">
+      <div>
+        <div style="font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; letter-spacing: .18em; text-transform: uppercase; color: rgba(245,242,235,.4);">05 — Education · 06 — Certifications</div>
+        <h2 style="margin: 18px 0 0; font-size: clamp(38px, 5.4vw, 78px); line-height: 1; letter-spacing: -.04em; font-weight: 500;">Foundations</h2>
+      </div>
+      <div style="font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; letter-spacing: .14em; text-transform: uppercase; color: rgba(245,242,235,.35);">Hover to pause</div>
+    </div>
+
+    <div style="position: relative; overflow: hidden; margin-top: 52px; mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent); -webkit-mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);">
+      <div class="rail-track" data-rail="1" style="display: flex; flex-wrap: nowrap; gap: 20px; width: max-content; animation: railLeft 46s linear infinite;">
+        <div data-r="rail-card" style="flex: none; width: 400px; background: #0A0E15; border: 1px solid rgba(245,242,235,.12); border-radius: 14px; padding: 24px 26px 26px; display: flex; gap: 16px;">
+          <div style="flex: none; width: 42px; height: 42px; border-radius: 50%; background: rgba(124,212,255,.16); color: #7CD4FF; display: flex; align-items: center; justify-content: center; font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: .04em;">SE</div>
+          <div>
+            <div style="font-size: 17px; font-weight: 500; line-height: 1.35; letter-spacing: -.01em;">B.Tech, Artificial Intelligence &amp; Data Science</div>
+            <div style="margin-top: 8px; font-size: 13.5px; line-height: 1.5; color: rgba(245,242,235,.55);">Sri Eshwar College of Engineering, Coimbatore · 2021 – 2025</div>
+          </div>
+        </div>
+        <div data-r="rail-card" style="flex: none; width: 400px; background: #0A0E15; border: 1px solid rgba(245,242,235,.12); border-radius: 14px; padding: 24px 26px 26px; display: flex; gap: 16px;">
+          <div style="flex: none; width: 42px; height: 42px; border-radius: 50%; background: rgba(255,122,69,.16); color: #FF7A45; display: flex; align-items: center; justify-content: center; font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: .04em;">JA</div>
+          <div>
+            <div style="font-size: 17px; font-weight: 500; line-height: 1.35; letter-spacing: -.01em;">Higher Secondary (HSC) &amp; SSLC — CBSE</div>
+            <div style="margin-top: 8px; font-size: 13.5px; line-height: 1.5; color: rgba(245,242,235,.55);">Jaivins Academy Hi-Tech, Salem · 2017 – 2021</div>
+          </div>
+        </div>
+        <div data-r="rail-card" style="flex: none; width: 400px; background: #0A0E15; border: 1px solid rgba(245,242,235,.12); border-radius: 14px; padding: 24px 26px 26px; display: flex; gap: 16px;">
+          <div style="flex: none; width: 42px; height: 42px; border-radius: 50%; background: rgba(245,242,235,.1); color: rgba(245,242,235,.8); display: flex; align-items: center; justify-content: center; font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: .04em;">TA</div>
+          <div>
+            <div style="font-size: 17px; font-weight: 500; line-height: 1.35; letter-spacing: -.01em;">Languages</div>
+            <div style="margin-top: 8px; font-size: 13.5px; line-height: 1.5; color: rgba(245,242,235,.55);">Tamil — Native · English — Professional working proficiency</div>
+          </div>
+        </div>
+        <div data-r="rail-card" style="flex: none; width: 400px; background: #0A0E15; border: 1px solid rgba(245,242,235,.12); border-radius: 14px; padding: 24px 26px 26px; display: flex; gap: 16px;">
+          <div style="flex: none; width: 42px; height: 42px; border-radius: 50%; background: rgba(124,212,255,.16); color: #7CD4FF; display: flex; align-items: center; justify-content: center; font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: .04em;">NM</div>
+          <div>
+            <div style="font-size: 17px; font-weight: 500; line-height: 1.35; letter-spacing: -.01em;">Naan Mudhalvan skilling program</div>
+            <div style="margin-top: 8px; font-size: 13.5px; line-height: 1.5; color: rgba(245,242,235,.55);">Unity content delivered for the Tamil Nadu government initiative</div>
+          </div>
+        </div>
+        <div aria-hidden="true" data-r="rail-card" style="flex: none; width: 400px; background: #0A0E15; border: 1px solid rgba(245,242,235,.12); border-radius: 14px; padding: 24px 26px 26px; display: flex; gap: 16px;">
+          <div style="flex: none; width: 42px; height: 42px; border-radius: 50%; background: rgba(124,212,255,.16); color: #7CD4FF; display: flex; align-items: center; justify-content: center; font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: .04em;">SE</div>
+          <div>
+            <div style="font-size: 17px; font-weight: 500; line-height: 1.35; letter-spacing: -.01em;">B.Tech, Artificial Intelligence &amp; Data Science</div>
+            <div style="margin-top: 8px; font-size: 13.5px; line-height: 1.5; color: rgba(245,242,235,.55);">Sri Eshwar College of Engineering, Coimbatore · 2021 – 2025</div>
+          </div>
+        </div>
+        <div aria-hidden="true" data-r="rail-card" style="flex: none; width: 400px; background: #0A0E15; border: 1px solid rgba(245,242,235,.12); border-radius: 14px; padding: 24px 26px 26px; display: flex; gap: 16px;">
+          <div style="flex: none; width: 42px; height: 42px; border-radius: 50%; background: rgba(255,122,69,.16); color: #FF7A45; display: flex; align-items: center; justify-content: center; font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: .04em;">JA</div>
+          <div>
+            <div style="font-size: 17px; font-weight: 500; line-height: 1.35; letter-spacing: -.01em;">Higher Secondary (HSC) &amp; SSLC — CBSE</div>
+            <div style="margin-top: 8px; font-size: 13.5px; line-height: 1.5; color: rgba(245,242,235,.55);">Jaivins Academy Hi-Tech, Salem · 2017 – 2021</div>
+          </div>
+        </div>
+        <div aria-hidden="true" data-r="rail-card" style="flex: none; width: 400px; background: #0A0E15; border: 1px solid rgba(245,242,235,.12); border-radius: 14px; padding: 24px 26px 26px; display: flex; gap: 16px;">
+          <div style="flex: none; width: 42px; height: 42px; border-radius: 50%; background: rgba(245,242,235,.1); color: rgba(245,242,235,.8); display: flex; align-items: center; justify-content: center; font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: .04em;">TA</div>
+          <div>
+            <div style="font-size: 17px; font-weight: 500; line-height: 1.35; letter-spacing: -.01em;">Languages</div>
+            <div style="margin-top: 8px; font-size: 13.5px; line-height: 1.5; color: rgba(245,242,235,.55);">Tamil — Native · English — Professional working proficiency</div>
+          </div>
+        </div>
+        <div aria-hidden="true" data-r="rail-card" style="flex: none; width: 400px; background: #0A0E15; border: 1px solid rgba(245,242,235,.12); border-radius: 14px; padding: 24px 26px 26px; display: flex; gap: 16px;">
+          <div style="flex: none; width: 42px; height: 42px; border-radius: 50%; background: rgba(124,212,255,.16); color: #7CD4FF; display: flex; align-items: center; justify-content: center; font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: .04em;">NM</div>
+          <div>
+            <div style="font-size: 17px; font-weight: 500; line-height: 1.35; letter-spacing: -.01em;">Naan Mudhalvan skilling program</div>
+            <div style="margin-top: 8px; font-size: 13.5px; line-height: 1.5; color: rgba(245,242,235,.55);">Unity content delivered for the Tamil Nadu government initiative</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="position: relative; overflow: hidden; margin-top: 20px; mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent); -webkit-mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);">
+      <div class="rail-track" data-rail="1" style="display: flex; flex-wrap: nowrap; gap: 20px; width: max-content; animation: railRight 52s linear infinite;">
+        <div data-r="rail-card" style="flex: none; width: 400px; background: #0A0E15; border: 1px solid rgba(245,242,235,.12); border-radius: 14px; padding: 24px 26px 26px; display: flex; gap: 16px;">
+          <div style="flex: none; width: 42px; height: 42px; border-radius: 50%; background: rgba(255,122,69,.16); color: #FF7A45; display: flex; align-items: center; justify-content: center; font-family: 'IBM Plex Mono', monospace; font-size: 13px;">U</div>
+          <div>
+            <div style="font-size: 17px; font-weight: 500; line-height: 1.35; letter-spacing: -.01em;">Unity Game Developer 3D (C#)</div>
+            <div style="margin-top: 8px; font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: rgba(245,242,235,.45);">Udemy</div>
+          </div>
+        </div>
+        <div data-r="rail-card" style="flex: none; width: 400px; background: #0A0E15; border: 1px solid rgba(245,242,235,.12); border-radius: 14px; padding: 24px 26px 26px; display: flex; gap: 16px;">
+          <div style="flex: none; width: 42px; height: 42px; border-radius: 50%; background: rgba(255,122,69,.16); color: #FF7A45; display: flex; align-items: center; justify-content: center; font-family: 'IBM Plex Mono', monospace; font-size: 13px;">U</div>
+          <div>
+            <div style="font-size: 17px; font-weight: 500; line-height: 1.35; letter-spacing: -.01em;">Unity Game Development: 2D and 3D with C#</div>
+            <div style="margin-top: 8px; font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: rgba(245,242,235,.45);">Udemy</div>
+          </div>
+        </div>
+        <div data-r="rail-card" style="flex: none; width: 400px; background: #0A0E15; border: 1px solid rgba(245,242,235,.12); border-radius: 14px; padding: 24px 26px 26px; display: flex; gap: 16px;">
+          <div style="flex: none; width: 42px; height: 42px; border-radius: 50%; background: rgba(124,212,255,.16); color: #7CD4FF; display: flex; align-items: center; justify-content: center; font-family: 'IBM Plex Mono', monospace; font-size: 13px;">B</div>
+          <div>
+            <div style="font-size: 17px; font-weight: 500; line-height: 1.35; letter-spacing: -.01em;">Complete Blender 3D Game Animations</div>
+            <div style="margin-top: 8px; font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: rgba(245,242,235,.45);">Udemy</div>
+          </div>
+        </div>
+        <div data-r="rail-card" style="flex: none; width: 400px; background: #0A0E15; border: 1px solid rgba(245,242,235,.12); border-radius: 14px; padding: 24px 26px 26px; display: flex; gap: 16px;">
+          <div style="flex: none; width: 42px; height: 42px; border-radius: 50%; background: rgba(124,212,255,.16); color: #7CD4FF; display: flex; align-items: center; justify-content: center; font-family: 'IBM Plex Mono', monospace; font-size: 13px;">B</div>
+          <div>
+            <div style="font-size: 17px; font-weight: 500; line-height: 1.35; letter-spacing: -.01em;">Creating 3D Environments in Blender</div>
+            <div style="margin-top: 8px; font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: rgba(245,242,235,.45);">Udemy</div>
+          </div>
+        </div>
+        <div aria-hidden="true" data-r="rail-card" style="flex: none; width: 400px; background: #0A0E15; border: 1px solid rgba(245,242,235,.12); border-radius: 14px; padding: 24px 26px 26px; display: flex; gap: 16px;">
+          <div style="flex: none; width: 42px; height: 42px; border-radius: 50%; background: rgba(255,122,69,.16); color: #FF7A45; display: flex; align-items: center; justify-content: center; font-family: 'IBM Plex Mono', monospace; font-size: 13px;">U</div>
+          <div>
+            <div style="font-size: 17px; font-weight: 500; line-height: 1.35; letter-spacing: -.01em;">Unity Game Developer 3D (C#)</div>
+            <div style="margin-top: 8px; font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: rgba(245,242,235,.45);">Udemy</div>
+          </div>
+        </div>
+        <div aria-hidden="true" data-r="rail-card" style="flex: none; width: 400px; background: #0A0E15; border: 1px solid rgba(245,242,235,.12); border-radius: 14px; padding: 24px 26px 26px; display: flex; gap: 16px;">
+          <div style="flex: none; width: 42px; height: 42px; border-radius: 50%; background: rgba(255,122,69,.16); color: #FF7A45; display: flex; align-items: center; justify-content: center; font-family: 'IBM Plex Mono', monospace; font-size: 13px;">U</div>
+          <div>
+            <div style="font-size: 17px; font-weight: 500; line-height: 1.35; letter-spacing: -.01em;">Unity Game Development: 2D and 3D with C#</div>
+            <div style="margin-top: 8px; font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: rgba(245,242,235,.45);">Udemy</div>
+          </div>
+        </div>
+        <div aria-hidden="true" data-r="rail-card" style="flex: none; width: 400px; background: #0A0E15; border: 1px solid rgba(245,242,235,.12); border-radius: 14px; padding: 24px 26px 26px; display: flex; gap: 16px;">
+          <div style="flex: none; width: 42px; height: 42px; border-radius: 50%; background: rgba(124,212,255,.16); color: #7CD4FF; display: flex; align-items: center; justify-content: center; font-family: 'IBM Plex Mono', monospace; font-size: 13px;">B</div>
+          <div>
+            <div style="font-size: 17px; font-weight: 500; line-height: 1.35; letter-spacing: -.01em;">Complete Blender 3D Game Animations</div>
+            <div style="margin-top: 8px; font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: rgba(245,242,235,.45);">Udemy</div>
+          </div>
+        </div>
+        <div aria-hidden="true" data-r="rail-card" style="flex: none; width: 400px; background: #0A0E15; border: 1px solid rgba(245,242,235,.12); border-radius: 14px; padding: 24px 26px 26px; display: flex; gap: 16px;">
+          <div style="flex: none; width: 42px; height: 42px; border-radius: 50%; background: rgba(124,212,255,.16); color: #7CD4FF; display: flex; align-items: center; justify-content: center; font-family: 'IBM Plex Mono', monospace; font-size: 13px;">B</div>
+          <div>
+            <div style="font-size: 17px; font-weight: 500; line-height: 1.35; letter-spacing: -.01em;">Creating 3D Environments in Blender</div>
+            <div style="margin-top: 8px; font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: rgba(245,242,235,.45);">Udemy</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="padding: 0 40px;">
+        <div data-reveal="1" style="margin-top: 56px; padding-top: 26px; border-top: 1px solid rgba(245,242,235,.1);">
+          <div style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: rgba(245,242,235,.4);">Strengths</div>
+          <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px;">
+            <span style="font-size: 13.5px; padding: 8px 13px; background: rgba(245,242,235,.06); border-radius: 999px; color: rgba(245,242,235,.75);">End-to-end ownership: data → model → deployment</span>
+            <span style="font-size: 13.5px; padding: 8px 13px; background: rgba(245,242,235,.06); border-radius: 999px; color: rgba(245,242,235,.75);">On-site client delivery</span>
+            <span style="font-size: 13.5px; padding: 8px 13px; background: rgba(245,242,235,.06); border-radius: 999px; color: rgba(245,242,235,.75);">Cross-functional collaboration</span>
+            <span style="font-size: 13.5px; padding: 8px 13px; background: rgba(245,242,235,.06); border-radius: 999px; color: rgba(245,242,235,.75);">Rapid prototyping</span>
+            <span style="font-size: 13.5px; padding: 8px 13px; background: rgba(245,242,235,.06); border-radius: 999px; color: rgba(245,242,235,.75);">Production deployment &amp; optimisation</span>
+            <span style="font-size: 13.5px; padding: 8px 13px; background: rgba(245,242,235,.06); border-radius: 999px; color: rgba(245,242,235,.75);">Clear technical communication</span>
+          </div>
+        </div>
+    </div>
+  </section>
+
+  <section data-reveal="1" style="padding: 130px 40px 0;">
+    <div data-r="avail" style="border: 1px solid rgba(245,242,235,.14); padding: 48px 40px; display: grid; grid-template-columns: 1fr auto; gap: 40px; align-items: center; background: linear-gradient(120deg, rgba(255,122,69,.07), rgba(124,212,255,.06));">
+      <div>
+        <div style="display: flex; align-items: center; gap: 10px; font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; letter-spacing: .18em; text-transform: uppercase; color: rgba(245,242,235,.5);">
+          <span style="width: 7px; height: 7px; border-radius: 50%; background: #FF7A45; animation: breathe 2.6s ease-in-out infinite;"></span>
+          <span>Currently open to</span>
+        </div>
+        <h2 style="margin: 22px 0 0; font-size: clamp(26px, 3.1vw, 44px); line-height: 1.1; letter-spacing: -.03em; font-weight: 500; max-width: 900px;">Unity / XR and AI engineering roles — in India or relocating internationally.</h2>
+        <p style="margin: 18px 0 0; max-width: 720px; font-size: 16px; line-height: 1.6; color: rgba(245,242,235,.6);">Two years of production work across Unity, XR and computer vision, with client delivery on factory floors. Happy to talk about relocation, remote collaboration across time zones, or a trial project.</p>
+      </div>
+      <a href="mailto:dharaneeshrage@gmail.com?subject=Role%20enquiry" class="avail-cta" style="white-space: nowrap; background: #F5F2EB; color: #05070B; border-radius: 999px; padding: 17px 30px; font-size: 15px; font-weight: 500;">Start a conversation →</a>
+    </div>
+  </section>
+
+  <section id="connect" style="position: relative; overflow: hidden; padding: 130px 40px 56px;">
+    <div style="position: absolute; inset: 0; background: radial-gradient(ellipse at bottom, #101A24 0%, #05070B 62%);"></div>
+    <div id="stars-sm" style="position: absolute; left: 0; top: 0; width: 1px; height: 1px; background: transparent; animation: animStar 60s linear infinite;"><div style="position: absolute; top: 2000px; width: 1px; height: 1px; background: transparent;"></div></div>
+    <div id="stars-md" style="position: absolute; left: 0; top: 0; width: 2px; height: 2px; background: transparent; animation: animStar 110s linear infinite;"><div style="position: absolute; top: 2000px; width: 2px; height: 2px; background: transparent;"></div></div>
+    <div id="stars-lg" style="position: absolute; left: 0; top: 0; width: 3px; height: 3px; background: transparent; animation: animStar 170s linear infinite;"><div style="position: absolute; top: 2000px; width: 3px; height: 3px; background: transparent;"></div></div>
+    <div data-reveal="1" data-r="connect" style="position: relative; display: grid; grid-template-columns: 380px 1fr; gap: 64px; align-items: center;">
+      <div style="background: #0A0E15; border: 1px solid rgba(245,242,235,.12); padding: 22px;">
+        <div style="position: relative; aspect-ratio: 4 / 5; overflow: hidden;">
+          <img src="assets/portrait.jpg" alt="Dharaneesh A M" style="width: 100%; height: 100%; object-fit: cover; object-position: 46% 20%; filter: saturate(.8);">
+        </div>
+        <div style="margin-top: 22px; font-size: 24px; font-weight: 500; letter-spacing: -.02em;">Dharaneesh A M</div>
+        <div style="margin-top: 8px; font-size: 15px; line-height: 1.55; color: rgba(245,242,235,.58);">Unity / XR developer and AI engineer. Chennai, India.</div>
+        <div style="display: flex; gap: 10px; margin-top: 22px;">
+          <a href="https://github.com/DharaneeshAM" target="_blank" rel="noopener" class="social-link" style="flex: 1; text-align: center; font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; letter-spacing: .1em; text-transform: uppercase; padding: 12px 0; border: 1px solid rgba(245,242,235,.16); border-radius: 6px;">GitHub</a>
+          <a href="https://linkedin.com/in/dharaneesh-a-m" target="_blank" rel="noopener" class="social-link" style="flex: 1; text-align: center; font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; letter-spacing: .1em; text-transform: uppercase; padding: 12px 0; border: 1px solid rgba(245,242,235,.16); border-radius: 6px;">LinkedIn</a>
+        </div>
+      </div>
+
+      <div>
+        <h2 style="margin: 0; font-size: clamp(46px, 8vw, 128px); line-height: .9; letter-spacing: -.05em; font-weight: 600; text-transform: uppercase;">Let's build<br><span style="color: rgba(245,242,235,.28);">together</span></h2>
+        <div style="display: grid; gap: 1px; margin-top: 48px; background: rgba(245,242,235,.12); border-top: 1px solid rgba(245,242,235,.12); border-bottom: 1px solid rgba(245,242,235,.12);">
+          <a href="mailto:dharaneeshrage@gmail.com" class="contact-row" style="background: #05070B; padding: 24px 4px; display: grid; grid-template-columns: 160px 1fr auto; gap: 20px; align-items: baseline;" data-r="contact-row">
+            <span style="font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; letter-spacing: .16em; text-transform: uppercase; color: rgba(245,242,235,.45);">Email</span>
+            <span style="font-size: clamp(18px, 1.9vw, 26px); letter-spacing: -.02em;">dharaneeshrage@gmail.com</span>
+            <span style="font-family: 'IBM Plex Mono', monospace; font-size: 14px; color: rgba(245,242,235,.4);">↗</span>
+          </a>
+          <a href="tel:+919514589002" class="contact-row" style="background: #05070B; padding: 24px 4px; display: grid; grid-template-columns: 160px 1fr auto; gap: 20px; align-items: baseline;" data-r="contact-row">
+            <span style="font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; letter-spacing: .16em; text-transform: uppercase; color: rgba(245,242,235,.45);">Phone</span>
+            <span style="font-size: clamp(18px, 1.9vw, 26px); letter-spacing: -.02em;">+91 95145 89002</span>
+            <span style="font-family: 'IBM Plex Mono', monospace; font-size: 14px; color: rgba(245,242,235,.4);">↗</span>
+          </a>
+          <a href="https://dharaneesham.onrender.com" target="_blank" rel="noopener" class="contact-row" style="background: #05070B; padding: 24px 4px; display: grid; grid-template-columns: 160px 1fr auto; gap: 20px; align-items: baseline;" data-r="contact-row">
+            <span style="font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; letter-spacing: .16em; text-transform: uppercase; color: rgba(245,242,235,.45);">Portfolio</span>
+            <span style="font-size: clamp(18px, 1.9vw, 26px); letter-spacing: -.02em;">dharaneesham.onrender.com</span>
+            <span style="font-family: 'IBM Plex Mono', monospace; font-size: 14px; color: rgba(245,242,235,.4);">↗</span>
+          </a>
+          <a href="assets/Dharaneesh_A_M_Resume.pdf" download class="contact-row" style="background: #05070B; padding: 24px 4px; display: grid; grid-template-columns: 160px 1fr auto; gap: 20px; align-items: baseline;" data-r="contact-row">
+            <span style="font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; letter-spacing: .16em; text-transform: uppercase; color: rgba(245,242,235,.45);">Résumé</span>
+            <span style="font-size: clamp(18px, 1.9vw, 26px); letter-spacing: -.02em;">Download PDF</span>
+            <span style="font-family: 'IBM Plex Mono', monospace; font-size: 14px; color: rgba(245,242,235,.4);">↓</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div style="position: relative; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; margin-top: 88px; padding-top: 22px; border-top: 1px solid rgba(245,242,235,.1); font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; letter-spacing: .1em; color: rgba(245,242,235,.4);">
+      <span>Dharaneesh A M — Unity / XR · AI / ML</span>
+      <span>Chennai, India</span>
+      <span>©2026</span>
+    </div>
+  </section>
+</div>
+</body>
+</html>
