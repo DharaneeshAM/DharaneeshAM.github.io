@@ -162,29 +162,30 @@
     mq.addEventListener("change", (e) => { if (!e.matches) setOpen(false); });
   }
 
-  // Safety net for the scroll-linked reveal animations ([data-reveal],
-  // [data-blur], .letter — all driven by CSS `animation-timeline: view()`).
-  // Support for that feature is inconsistent on mobile browsers, and even
-  // where it's nominally supported, an element already inside the viewport
-  // on load can get stuck at its pre-animation opacity: 0 until a scroll
-  // event happens to recompute it. Rather than feature-detecting (which
-  // can't distinguish "unsupported" from "supported but not computing
-  // reliably here"), this checks the actual rendered outcome: once an
-  // element scrolls into view, give the CSS animation a moment to finish,
-  // then force it visible if it's still sitting at opacity 0.
-  function initRevealFallback() {
+  // Mobile reveal for [data-reveal]/[data-blur]/.letter. Desktop keeps the
+  // native CSS `animation-timeline: view()` scroll-linked effect (see
+  // styles.css) — it's reliable there. On mobile that CSS feature is
+  // disabled outright (same stylesheet) because on-device testing found it
+  // can compute a keyframe's progress once and then never re-evaluate it,
+  // leaving content stuck at a random partial opacity/blur — not
+  // necessarily fully hidden, so no after-the-fact "is it still invisible"
+  // check can reliably catch every case. IntersectionObserver + a plain CSS
+  // transition sidesteps the unreliable feature entirely and always
+  // resolves to the fully-revealed end state.
+  function initMobileReveal() {
+    const mq = window.matchMedia("(max-width: 900px)");
+    if (!mq.matches) return;
     const targets = document.querySelectorAll("[data-reveal], [data-blur], .letter");
     if (!targets.length) return;
-    const reveal = (el) => { el.style.animation = "none"; el.style.opacity = "1"; el.style.transform = "none"; el.style.filter = "none"; };
-    if (!("IntersectionObserver" in window)) { targets.forEach(reveal); return; }
+    if (!("IntersectionObserver" in window)) {
+      targets.forEach((el) => el.classList.add("is-visible"));
+      return;
+    }
     const observer = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
         if (!entry.isIntersecting) return;
-        const el = entry.target;
-        observer.unobserve(el);
-        setTimeout(() => {
-          if (parseFloat(getComputedStyle(el).opacity) < 0.05) reveal(el);
-        }, 1200);
+        entry.target.classList.add("is-visible");
+        observer.unobserve(entry.target);
       });
     }, { threshold: 0.05, rootMargin: "0px 0px -5% 0px" });
     targets.forEach((el) => observer.observe(el));
@@ -198,6 +199,6 @@
     initTubes();
     initWorkFilter();
     initNavToggle();
-    initRevealFallback();
+    initMobileReveal();
   });
 })();
